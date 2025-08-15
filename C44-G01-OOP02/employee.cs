@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace C44_G01_OOP02
 {
-    internal class employee
+    internal class Employee
     {
         public enum SecurityLevel { Guest, Developer, Secretary, DBA, SecurityOfficer }
 
@@ -26,7 +26,7 @@ namespace C44_G01_OOP02
             public override string ToString() => $"{Day}/{Month}/{Year}";
         }
 
-        public class Employee
+        public class employee
         {
             private char _gender;
             private decimal _salary;
@@ -48,7 +48,7 @@ namespace C44_G01_OOP02
                 set => _salary = value >= 0 ? value : throw new ArgumentException("Salary cannot be negative");
             }
 
-            public Employee(int id, string name, SecurityLevel securityLevel, decimal salary, HiringDate hireDate, char gender)
+            public employee(int id, string name, SecurityLevel securityLevel, decimal salary, HiringDate hireDate, char gender)
             {
                 ID = id;
                 Name = name;
